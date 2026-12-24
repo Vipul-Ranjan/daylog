@@ -1,0 +1,15 @@
+# Firebase
+.firebase/
+*-debug.log
+
+# Secrets
+.env
+.env.*
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Misc
+node_modules/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
